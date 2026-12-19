@@ -6,9 +6,9 @@
 
 ## Principais pedidos (prompts)
 
-1. Envio do e-mail do desafio com o pacote `.zip` anexado, sem instrução adicional. A ferramenta leu REGRAS.md, INSTRUCOES.md e a especificação e produziu a primeira versão completa da entrega.
-2. "Tu poderia me explicar tudo sobre ele (o projeto)": explicação do sistema, das técnicas e dos defeitos principais.
-3. Pedido para concluir a entrega: a ferramenta montou os commits, separados por tarefa, e fez o envio ao GitHub.
+1. **Primeira versão das tarefas.** Enviei o e-mail e o pacote do desafio, e a ferramenta produziu a primeira versão das tarefas T1 a T8.
+2. **Entendimento do projeto.** Pedi uma explicação completa da atividade: o sistema, as técnicas de teste, o uso de `xfail` e os defeitos mais graves.
+3. **Organização da entrega.** Pedi ajuda para concluir a entrega: commits separados por tarefa, declaração de uso de IA e envio ao GitHub.
 
 ## O que a ferramenta verificou por execução
 
